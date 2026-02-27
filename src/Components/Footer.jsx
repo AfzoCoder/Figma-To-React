@@ -40,7 +40,7 @@ Control for much longer.
       </ul>
 
       <div className="flex-1">
-       <img src="../../public/images/Outbound.png" alt="" />
+       <img src="/images/Outbound.png" alt="" />
       </div>
 
 

@@ -53,7 +53,7 @@ const Services = () => {
                 <h3 className="font-sans text-xl font-semibold">{ser.serName}</h3>
                 <p className="text-lg font-semibold text-gray-500">{ser.serDetails}</p>
 
-                <span><img src="../../public/Shapes/redShape.png" className="absolute hidden bottom-[-10%] left-[-10%] group-hover:inline  -z-10" alt="" /></span>
+                <span><img src="/Shapes/redShape.png" className="absolute hidden bottom-[-10%] left-[-10%] group-hover:inline  -z-10" alt="" /></span>
             </div>
         })}
       </div>

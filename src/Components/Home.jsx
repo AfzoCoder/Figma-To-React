@@ -26,9 +26,9 @@ const Home = () => {
 
           <p className="w-[80%] font-semibold text-xl text-gray-500  ">Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.</p>
        
-       <div className="buttons h-[60px] flex font-sans items-center gap-3">
+       <div className="buttons h-15 flex font-sans items-center gap-3">
         <button className="rounded-xl px-6 py-4 cursor-pointer hover:scale-105 text-white font-semibold text-lg shadow-[#f1a501] bg-[#f1a501]">Find out more</button>
-        <button className="flex w-[60px] h-[60px] cursor-pointer hover:scale-105 justify-center items-center p-4 rounded-full bg-[#df6951] shadow-2xl shadow-[#df6951] text-white">< FaPlay  /></button>
+        <button className="flex w-15 h-15 cursor-pointer hover:scale-105 justify-center items-center p-4 rounded-full bg-[#df6951] shadow-2xl shadow-[#df6951] text-white">< FaPlay  /></button>
         <h4 className="text-lg text-gray-500">Play Demo</h4>
        </div>
         </div>
@@ -47,7 +47,7 @@ const Home = () => {
           <img src="/images/Traveller 1.png" alt="helo image" />
 
           <img
-            src="../../public/images/plane.png"
+            src="/images/plane.png"
             alt="plan image"
             className="absolute left-14 top-14"
           />

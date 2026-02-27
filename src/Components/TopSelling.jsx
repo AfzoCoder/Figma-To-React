@@ -7,19 +7,19 @@ const TopSelling = () => {
   const destinationsArray = [
     {
       desImg: destination1,
-      desPrice: '$542k',
+      desPrice: "$542k",
       desName: "Rome, Italty",
       desDetails: "10 Days Trip.",
     },
     {
       desImg: destination2,
-      desPrice: '$4.2k',
+      desPrice: "$4.2k",
       desName: "London, UK",
       desDetails: "12 Days Trip.",
     },
     {
       desImg: destination3,
-      desPrice: '$15k',
+      desPrice: "$15k",
       desName: "Full Europe",
       desDetails: "28 Days Trip.",
     },
@@ -47,16 +47,17 @@ const TopSelling = () => {
                   <h4>{des.desPrice}</h4>
                 </div>
                 <h4 className="text-lg font-semibold text-gray-500 mt-4 flex gap-2 justify-start items-center">
-                  <img src="/Shapes/Navigation.png" alt="" />{des.desDetails}
+                  <img src="/Shapes/Navigation.png" />
+                  {des.desDetails}
                 </h4>
               </span>
-
             </div>
           );
         })}
 
-        
-        <span className="absolute -right-16 -z-10"><img src="../../public/Shapes/shapedestination.png"  alt="" /></span>
+        <span className="absolute -right-16 -z-10">
+          <img src="/Shapes/shapedestination.png" />
+        </span>
       </div>
     </div>
   );

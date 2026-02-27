@@ -20,7 +20,7 @@ const AboutUs = () => {
       </div>
 
       <div className="right w-1/2 h-full">
-        <img src="../../public/images/aboutUS.png" />
+        <img src="/images/aboutUS.png" />
       </div>
       </div>
 

@@ -1,11 +1,11 @@
 import React from 'react'
-import Home from './Components/Home'
-import Services from './Components/Services'
-import TopSelling from './Components/topSelling'
-import ThreeSteps from './Components/ThreeSteps'
-import AboutUs from './Components/AboutUs'
-import Email from './Components/Email'
-import Footer from './Components/Footer'
+import Home from './Components/Home.jsx'
+import Services from './Components/Services.jsx'
+import TopSelling from './Components/topSelling.jsx'
+import ThreeSteps from './Components/ThreeSteps.jsx'
+import AboutUs from './Components/AboutUs.jsx'
+import Email from './Components/Email.jsx'
+import Footer from './Components/Footer.jsx'
 
 
 const App = () => {
