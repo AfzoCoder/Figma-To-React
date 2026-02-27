@@ -13,7 +13,7 @@ const App = () => {
     <div className='relative w-full min-h-screen flex flex-col justify-start items-center overflow-x-hidden'>
       {/* shape */}
       <div className=''>
-        <img src="../public/Shapes/Decore.svg" className='-rotate-5 w-[70vw] md:w-[50vw] absolute top-[-6vw] right-[-3vw] z-0'  />
+        <img src="/Shapes/Decore.svg" className='-rotate-5 w-[70vw] md:w-[50vw] absolute top-[-6vw] right-[-3vw] z-0'  />
       </div>
 
       <Home/>
