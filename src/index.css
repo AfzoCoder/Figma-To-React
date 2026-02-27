@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: LogoFont ;
+    src: url('/Fonts/Fredoka-VariableFont_wdth\,wght.ttf');
+}
+@font-face {
+    font-family: TitleFont ;
+    src: url('../public/Fonts/Lora-VariableFont_wght.ttf');
+}
